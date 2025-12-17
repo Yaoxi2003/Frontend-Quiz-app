@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@theme {
+  /* font */
+  --font-primary: "Rubik", sans-serif;
+
+  /* Font sizes */
+  --text-t1sm: 88px;
+  --text-t2sm: 40px;
+  --text-t3sm: 20px;
+  --text-t4sm: 18px;
+  --text-t5sm: 14px;
+
+  --text-t1: 144px;
+  --text-t2: 64px;
+  --text-t3: 36px;
+  --text-t4: 28px;
+  --text-t5: 24px;
+  --text-t6: 20px;
+
+  /* Color */
+  --color-bg: #F4F6FA;
+  --color-body: #626C7F;
+  --color-titles: #313E51;
+  --color-darkGreen: #2FD887;
+  --color-Green: #E0FDEF;
+  --color-darkPurple: #A729F5;
+  --color-Purple: #F6E7FF;
+  --color-Orange: #FFF5ED;
+  --color-darkOrange: #FF7E35;
+  --color-Blue: #ABC1E1;
+  --color-darkBlue: #306AFF;
+  --color-lightBlue: #EBF0FF;
+  --color-Red: #EE5454;
+  /* Spacing */
+  --spacing-mobileContent: 375px;
+  --spacing-tabletContent: 768px;
+  --spacing-maxContent: 1300px
+}
+
+body {
+  color: var(--color-body);
+  font-family: var(--font-primary);
+  font-size: var(--text-t5sm);
+  line-height: 1.2;
+
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer components {
+  /* ======= Typography ======== */
+  .title,
+  .subtitle {
+    @apply text-t2sm sm:text-t2 text-titles 
+  }
+  .subtitle {
+    @apply font-bold
+  }
+  .quiz-type, 
+  .option {
+    @apply text-t4sm sm:text-t4 font-semibold
+  }
+  .body {
+    @apply italic sm:text-t5
+  }
+  .question {
+    @apply text-t3sm sm:text-t3 font-semibold text-titles 
+  }
+  .score {
+    @apply text-t1sm sm:text-t1 font-bold  
+  }
+
+  /* ======= UI Components ======= */
+  .toggle-switch {
+    @apply relative inline-block w-[60px] h-[30px];
+  }
+  .toggle-switch input {
+    @apply opacity-0 w-0 h-0;
+  }
+  .slider {
+    @apply absolute cursor-pointer inset-0 bg-darkPurple transition-all duration-300 rounded-[34px];
+  }
+  .slider::before {
+    @apply absolute content-[''] h-[22px] w-[22px] left-[4px] bottom-[4px] bg-white transition-all duration-[400ms] rounded-full;
+  }
+  .toggle-switch input:checked + .slider {
+    @apply bg-darkPurple;
+  }
+  .toggle-switch input:checked + .slider::before {
+    @apply translate-x-[30px] bg-white;
+  }
+  .toggle-switch input:focus + .slider {
+    @apply shadow-[0_0_1px_#a4ffaf];
+  }
+
+  /* buttons */
+  .primary-btn {
+    @apply rounded-xl p-[24px] bg-white cursor-pointer transition-colors duration-300 shadow-lg
+  }
+  .submit-btn {
+    @apply p-[16px] sm:p-[20px] text-center bg-darkPurple text-t5sm sm:text-t5 font-semibold text-white transition-all hover:opacity-50
+  }
+  .entry-btn {
+    @apply text-left border-2 flex justify-between items-center gap-3 hover:border-darkPurple focus:border-darkPurple
+  }
+
+}
+
+
+
+
