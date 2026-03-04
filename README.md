@@ -1,16 +1,33 @@
-# React + Vite
+# Frontend Quiz App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
+This is a dynamic, multi-topic quiz application designed to test knowledge across various frontend disciplines. The app features a smooth, state-driven user experience where content is populated dynamically from a local data source. While the design specifications and brand assets were provided by Frontend Mentor, I was responsible for the entire technical implementation, including state management, keyboard accessibility, and the theme-switching logic.
 
-Currently, two official plugins are available:
+## Functionality
+The application delivers a comprehensive quiz experience with the following features:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Dynamic Subject Selection: Users can choose between different quiz topics (HTML, CSS, JavaScript, and Accessibility) populated via a data.json file.
 
-## React Compiler
+Interactive Quiz Logic: * Single-answer selection from four possible choices.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Validation logic that prevents submission without a selection.
 
-## Expanding the ESLint configuration
+Immediate visual feedback for correct and incorrect answers.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Progress Tracking: Users can navigate through questions sequentially and view their final score in a dedicated completion state.
+
+Theme Customization: A toggleable light and dark mode to suit user preference.
+
+Accessibility First: Fully navigable via keyboard, ensuring an inclusive experience for all users.
+
+Responsive Design: A mobile-first approach that ensures the interface remains intuitive and legible across all device sizes.
+
+Interactive Polish: Comprehensive hover and focus states for all buttons and selectable cards.
+
+## Acknowledgement of Contribution
+Design & Assets: The visual design, Figma files, and iconography are provided by Frontend Mentor.
+
+Development: I am the sole developer of this project. I architected the application logic, implemented the dynamic rendering of the JSON data, managed the quiz state (tracking scores and current questions), and authored the responsive styling and theme-switching functionality.
+
+## Live sites link
+https://frontendquizapp123.netlify.app/
